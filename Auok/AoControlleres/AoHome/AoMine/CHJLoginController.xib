@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="rzf-Co-z4F" userLabel="File's Owner" customClass="CHJLoginController" customModule="Bulter" customModuleProvider="target">
+            <connections>
+                <outlet property="gressView" destination="t0M-sQ-ZEk" id="dcT-v9-8CT"/>
+                <outlet property="titlelabel" destination="PRL-s6-Urk" id="D4t-zZ-yKz"/>
+                <outlet property="view" destination="Mph-Dq-gC4" id="6TK-kT-cbz"/>
+                <outlet property="webView" destination="HHx-rW-MKV" id="zi6-2C-WOZ"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="znA-77-zer" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="Mph-Dq-gC4">
+            <rect key="frame" x="0.0" y="0.0" width="390" height="844"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="B9O-DE-386">
+                    <rect key="frame" x="0.0" y="47" width="390" height="44"/>
+                    <subviews>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="0oQ-FU-Pld">
+                            <rect key="frame" x="0.0" y="0.0" width="55" height="44"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="55.01" id="lSo-O0-lZI"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" image="bannaerthirdMainDefault_fz"/>
+                            <connections>
+                                <action selector="back:" destination="rzf-Co-z4F" eventType="touchUpInside" id="PkG-6M-uLZ"/>
+                            </connections>
+                        </button>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="--" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="PRL-s6-Urk">
+                            <rect key="frame" x="187.33333333333334" y="11.666666666666664" width="15.333333333333343" height="21"/>
+                            <fontDescription key="fontDescription" type="system" weight="medium" pointSize="17"/>
+                            <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <progressView opaque="NO" contentMode="scaleToFill" verticalHuggingPriority="750" progress="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="t0M-sQ-ZEk">
+                            <rect key="frame" x="0.0" y="42" width="390" height="2"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="2.02" id="uxi-CV-TNJ"/>
+                            </constraints>
+                        </progressView>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstItem="0oQ-FU-Pld" firstAttribute="leading" secondItem="B9O-DE-386" secondAttribute="leading" id="zAv-xn-hrk"/>
+                        <constraint firstAttribute="bottom" secondItem="t0M-sQ-ZEk" secondAttribute="bottom" id="K98-yf-A7Z"/>
+                        <constraint firstAttribute="trailing" secondItem="t0M-sQ-ZEk" secondAttribute="trailing" id="BYi-GL-l5O"/>
+                        <constraint firstItem="t0M-sQ-ZEk" firstAttribute="leading" secondItem="B9O-DE-386" secondAttribute="leading" id="FEI-kH-Mso"/>
+                        <constraint firstItem="PRL-s6-Urk" firstAttribute="centerX" secondItem="B9O-DE-386" secondAttribute="centerX" id="0zy-b4-nYf"/>
+                        <constraint firstAttribute="height" constant="44.01" id="hQd-Z3-CIq"/>
+                        <constraint firstAttribute="bottom" secondItem="0oQ-FU-Pld" secondAttribute="bottom" id="Xkd-TK-2a3"/>
+                        <constraint firstItem="PRL-s6-Urk" firstAttribute="centerY" secondItem="B9O-DE-386" secondAttribute="centerY" id="EZE-M7-cdF"/>
+                        <constraint firstItem="0oQ-FU-Pld" firstAttribute="top" secondItem="B9O-DE-386" secondAttribute="top" id="OR5-WS-wkb"/>
+                    </constraints>
+                </view>
+                <wkWebView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="HHx-rW-MKV">
+                    <rect key="frame" x="0.0" y="91" width="390" height="719"/>
+                    <wkWebViewConfiguration key="configuration">
+                        <audiovisualMediaTypes key="mediaTypesRequiringUserActionForPlayback" none="YES"/>
+                        <wkPreferences key="preferences"/>
+                    </wkWebViewConfiguration>
+                </wkWebView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="5vH-sT-BHz"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="B9O-DE-386" firstAttribute="leading" secondItem="5vH-sT-BHz" secondAttribute="leading" id="aik-vx-GvF"/>
+                <constraint firstItem="HHx-rW-MKV" firstAttribute="top" secondItem="B9O-DE-386" secondAttribute="bottom" id="qGH-5l-RDh"/>
+                <constraint firstItem="B9O-DE-386" firstAttribute="top" secondItem="5vH-sT-BHz" secondAttribute="top" id="XnV-pW-bJR"/>
+                <constraint firstItem="5vH-sT-BHz" firstAttribute="trailing" secondItem="HHx-rW-MKV" secondAttribute="trailing" id="zN9-Py-9g4"/>
+                <constraint firstItem="5vH-sT-BHz" firstAttribute="bottom" secondItem="HHx-rW-MKV" secondAttribute="bottom" id="4Wd-YA-2nZ"/>
+                <constraint firstItem="HHx-rW-MKV" firstAttribute="leading" secondItem="5vH-sT-BHz" secondAttribute="leading" id="5ws-6V-SDW"/>
+                <constraint firstAttribute="trailing" secondItem="B9O-DE-386" secondAttribute="trailing" id="PLX-25-Ub2"/>
+            </constraints>
+            <point key="canvasLocation" x="131" y="-12"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="bannaerthirdMainDefault_fz" width="10" height="18"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

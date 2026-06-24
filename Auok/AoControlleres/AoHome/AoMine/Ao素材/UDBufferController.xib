@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="rzf-Co-z4F" userLabel="File's Owner" customClass="UDBufferController" customModule="Auok" customModuleProvider="target">
+            <connections>
+                <outlet property="collectionView" destination="FYc-NM-FFs" id="Izz-ff-O63"/>
+                <outlet property="deletebutton" destination="fMy-0j-Bfv" id="5Le-RF-fVy"/>
+                <outlet property="view" destination="Mph-Dq-gC4" id="6TK-kT-cbz"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="znA-77-zer" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="Mph-Dq-gC4">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="C3r-s6-1hk">
+                    <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                    <subviews>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="qFZ-Bi-nB8">
+                            <rect key="frame" x="0.0" y="0.0" width="55" height="44"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="54.960000000000001" id="enj-Dc-cKU"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" image="bannaerthirdMainDefault_fz"/>
+                            <connections>
+                                <action selector="backAction:" destination="rzf-Co-z4F" eventType="touchUpInside" id="vwt-lL-N0y"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" adjustsImageWhenHighlighted="NO" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="pRM-ri-PKN">
+                            <rect key="frame" x="308" y="0.0" width="75" height="44"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="74.969999999999999" id="MPH-Ab-qUc"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" image="pointlabelWork"/>
+                            <connections>
+                                <action selector="buttonAction:" destination="rzf-Co-z4F" eventType="touchUpInside" id="LeX-8F-LFn"/>
+                            </connections>
+                        </button>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="变装素材" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="aHr-Qb-mtP">
+                            <rect key="frame" x="162" y="11.333333333333329" width="69" height="21"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="43.979999999999997" id="2LJ-YK-wVz"/>
+                        <constraint firstAttribute="bottom" secondItem="pRM-ri-PKN" secondAttribute="bottom" id="5Zq-T5-3S0"/>
+                        <constraint firstAttribute="trailing" secondItem="pRM-ri-PKN" secondAttribute="trailing" constant="9.9900000000000002" id="Jyl-7C-ww9"/>
+                        <constraint firstItem="qFZ-Bi-nB8" firstAttribute="top" secondItem="C3r-s6-1hk" secondAttribute="top" id="L72-NO-mP6"/>
+                        <constraint firstAttribute="bottom" secondItem="qFZ-Bi-nB8" secondAttribute="bottom" id="NHP-sR-ImC"/>
+                        <constraint firstItem="aHr-Qb-mtP" firstAttribute="centerX" secondItem="C3r-s6-1hk" secondAttribute="centerX" id="RtP-CF-KTg"/>
+                        <constraint firstItem="qFZ-Bi-nB8" firstAttribute="leading" secondItem="C3r-s6-1hk" secondAttribute="leading" id="VCX-zH-C0i"/>
+                        <constraint firstItem="pRM-ri-PKN" firstAttribute="top" secondItem="C3r-s6-1hk" secondAttribute="top" id="bTC-PS-9Bx"/>
+                        <constraint firstItem="aHr-Qb-mtP" firstAttribute="centerY" secondItem="C3r-s6-1hk" secondAttribute="centerY" id="w3X-bg-hY3"/>
+                    </constraints>
+                </view>
+                <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="FYc-NM-FFs">
+                    <rect key="frame" x="0.0" y="108" width="393" height="705"/>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="10" id="FBy-UF-Ios">
+                        <size key="itemSize" width="128" height="128"/>
+                        <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                        <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                        <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                    </collectionViewFlowLayout>
+                    <connections>
+                        <outlet property="dataSource" destination="rzf-Co-z4F" id="Z7H-qk-nQ7"/>
+                        <outlet property="delegate" destination="rzf-Co-z4F" id="PSV-Xx-3LN"/>
+                    </connections>
+                </collectionView>
+                <button hidden="YES" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="fMy-0j-Bfv">
+                    <rect key="frame" x="15" y="749" width="363" height="54"/>
+                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                    <state key="normal" image="phonebtnLeanSocket"/>
+                    <connections>
+                        <action selector="deleteAction:" destination="rzf-Co-z4F" eventType="touchUpInside" id="CCo-yk-JtM"/>
+                    </connections>
+                </button>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="5vH-sT-BHz"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="C3r-s6-1hk" firstAttribute="leading" secondItem="5vH-sT-BHz" secondAttribute="leading" id="1bD-ca-yyo"/>
+                <constraint firstItem="C3r-s6-1hk" firstAttribute="top" secondItem="5vH-sT-BHz" secondAttribute="top" id="AWZ-qt-ypt"/>
+                <constraint firstAttribute="trailing" secondItem="C3r-s6-1hk" secondAttribute="trailing" id="BpG-HD-0cn"/>
+                <constraint firstItem="5vH-sT-BHz" firstAttribute="bottom" secondItem="FYc-NM-FFs" secondAttribute="bottom" constant="5.0300000000000002" id="CTN-gI-Xga"/>
+                <constraint firstItem="FYc-NM-FFs" firstAttribute="top" secondItem="C3r-s6-1hk" secondAttribute="bottom" constant="5.0099999999999998" id="Nqc-jL-5sd"/>
+                <constraint firstItem="5vH-sT-BHz" firstAttribute="trailing" secondItem="fMy-0j-Bfv" secondAttribute="trailing" constant="15.02" id="OaR-mz-Yc5"/>
+                <constraint firstItem="5vH-sT-BHz" firstAttribute="bottom" secondItem="fMy-0j-Bfv" secondAttribute="bottom" constant="15.02" id="RFx-eS-sHo"/>
+                <constraint firstItem="fMy-0j-Bfv" firstAttribute="leading" secondItem="5vH-sT-BHz" secondAttribute="leading" constant="15.029999999999999" id="TEJ-bw-1Td"/>
+                <constraint firstItem="5vH-sT-BHz" firstAttribute="trailing" secondItem="FYc-NM-FFs" secondAttribute="trailing" id="bAc-Lp-o0w"/>
+                <constraint firstItem="FYc-NM-FFs" firstAttribute="leading" secondItem="5vH-sT-BHz" secondAttribute="leading" id="dW7-uu-trQ"/>
+            </constraints>
+            <point key="canvasLocation" x="132" y="-11"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="bannaerthirdMainDefault_fz" width="10" height="18"/>
+        <image name="phonebtnLeanSocket" width="358" height="54"/>
+        <image name="pointlabelWork" width="62" height="26"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

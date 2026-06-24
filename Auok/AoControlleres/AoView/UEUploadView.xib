@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="rzf-Co-z4F" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="znA-77-zer" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="GtW-8m-LZA" customClass="UEUploadView" customModule="Bulter" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <imageView clipsSubviews="YES" userInteractionEnabled="NO" alpha="0.20999999999999999" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="lDi-Y8-sPW">
+                    <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                    <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                </imageView>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="KZq-D5-Xy7">
+                    <rect key="frame" x="27.666666666666657" y="190" width="338" height="388"/>
+                    <subviews>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="nextSelect" translatesAutoresizingMaskIntoConstraints="NO" id="Tf0-8K-28C">
+                            <rect key="frame" x="0.0" y="0.0" width="338" height="388"/>
+                        </imageView>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Etl-UY-zpS">
+                            <rect key="frame" x="19" y="45" width="32" height="32"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="31.99" id="oNp-KS-RBP"/>
+                                <constraint firstAttribute="width" constant="32.01" id="ft4-dE-poI"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" image="loadingBannaersecond"/>
+                            <connections>
+                                <action selector="closeAction:" destination="GtW-8m-LZA" eventType="touchUpInside" id="srH-4B-5PG"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="tdt-mx-7gk">
+                            <rect key="frame" x="56" y="273" width="225" height="53"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="53.05" id="2xk-ye-Bcz"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <connections>
+                                <action selector="buttonAction:" destination="GtW-8m-LZA" eventType="touchUpInside" id="25F-Q8-4Qm"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <constraints>
+                        <constraint firstItem="Tf0-8K-28C" firstAttribute="top" secondItem="KZq-D5-Xy7" secondAttribute="top" id="YYi-tZ-bO5"/>
+                        <constraint firstAttribute="bottom" secondItem="Tf0-8K-28C" secondAttribute="bottom" id="z0J-jJ-YeW"/>
+                        <constraint firstItem="Etl-UY-zpS" firstAttribute="leading" secondItem="KZq-D5-Xy7" secondAttribute="leading" constant="18.99" id="qyf-D8-a4k"/>
+                        <constraint firstAttribute="bottom" secondItem="tdt-mx-7gk" secondAttribute="bottom" constant="62.04" id="58t-en-b5O"/>
+                        <constraint firstAttribute="width" constant="338.01" id="qRx-Gf-bxT"/>
+                        <constraint firstItem="Etl-UY-zpS" firstAttribute="top" secondItem="KZq-D5-Xy7" secondAttribute="top" constant="45.01" id="0cb-3U-p6r"/>
+                        <constraint firstAttribute="height" constant="387.99" id="VrI-jI-7Sn"/>
+                        <constraint firstItem="tdt-mx-7gk" firstAttribute="leading" secondItem="KZq-D5-Xy7" secondAttribute="leading" constant="55.98" id="Vbt-Br-ykL"/>
+                        <constraint firstAttribute="trailing" secondItem="tdt-mx-7gk" secondAttribute="trailing" constant="57.05" id="LZJ-xq-uZr"/>
+                        <constraint firstItem="Tf0-8K-28C" firstAttribute="leading" secondItem="KZq-D5-Xy7" secondAttribute="leading" id="mZ8-PL-sZL"/>
+                        <constraint firstAttribute="trailing" secondItem="Tf0-8K-28C" secondAttribute="trailing" id="o8C-DU-aLC"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="EXa-zo-i1L"/>
+            <constraints>
+                <constraint firstItem="lDi-Y8-sPW" firstAttribute="leading" secondItem="EXa-zo-i1L" secondAttribute="leading" id="MHR-bC-v06"/>
+                <constraint firstItem="lDi-Y8-sPW" firstAttribute="top" secondItem="GtW-8m-LZA" secondAttribute="top" id="m90-NQ-pEW"/>
+                <constraint firstItem="KZq-D5-Xy7" firstAttribute="centerX" secondItem="GtW-8m-LZA" secondAttribute="centerX" id="Iz5-8C-65j"/>
+                <constraint firstAttribute="bottom" secondItem="lDi-Y8-sPW" secondAttribute="bottom" id="2Al-56-URF"/>
+                <constraint firstItem="EXa-zo-i1L" firstAttribute="trailing" secondItem="lDi-Y8-sPW" secondAttribute="trailing" id="Juf-kB-F8Y"/>
+                <constraint firstItem="KZq-D5-Xy7" firstAttribute="top" secondItem="GtW-8m-LZA" secondAttribute="top" constant="190.03" id="c0Z-ss-kPW"/>
+            </constraints>
+            <point key="canvasLocation" x="130.53435114503816" y="-12.67605633802817"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="loadingBannaersecond" width="32" height="32"/>
+        <image name="nextSelect" width="338" height="388"/>
+    </resources>
+</document>

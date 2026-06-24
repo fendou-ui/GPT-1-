@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="rzf-Co-z4F" userLabel="File's Owner" customClass="JBannerAvatarController" customModule="Bulter" customModuleProvider="target">
+            <connections>
+                <outlet property="bgView" destination="kE0-ou-74D" id="vI3-Ql-jfF"/>
+                <outlet property="picImage" destination="5Mq-0S-9P2" id="VjH-kD-OCk"/>
+                <outlet property="savebutton" destination="G47-1r-7M4" id="ggW-Ll-xrU"/>
+                <outlet property="view" destination="Mph-Dq-gC4" id="6TK-kT-cbz"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="znA-77-zer" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="Mph-Dq-gC4">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="qnl-af-J9v">
+                    <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                    <subviews>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="pbE-pr-EBt">
+                            <rect key="frame" x="0.0" y="0.0" width="55" height="44"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="55.020000000000003" id="sZu-9m-v76"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" image="numberStore"/>
+                            <connections>
+                                <action selector="backAction:" destination="rzf-Co-z4F" eventType="touchUpInside" id="Xu8-O6-ovZ"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" alpha="0.59999999999999998" contentMode="scaleToFill" enabled="NO" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="G47-1r-7M4">
+                            <rect key="frame" x="308" y="0.0" width="75" height="44"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="74.989999999999995" id="Owh-Y8-0sg"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" image="modityBannaersecond"/>
+                            <connections>
+                                <action selector="saveAction:" destination="rzf-Co-z4F" eventType="touchUpInside" id="qsG-UI-Zkt"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <constraints>
+                        <constraint firstAttribute="trailing" secondItem="G47-1r-7M4" secondAttribute="trailing" constant="9.9800000000000004" id="7OF-WJ-Roy"/>
+                        <constraint firstItem="G47-1r-7M4" firstAttribute="top" secondItem="qnl-af-J9v" secondAttribute="top" id="Bml-nh-9P7"/>
+                        <constraint firstAttribute="height" constant="43.979999999999997" id="KzB-NX-x54"/>
+                        <constraint firstItem="pbE-pr-EBt" firstAttribute="top" secondItem="qnl-af-J9v" secondAttribute="top" id="Otj-jV-dah"/>
+                        <constraint firstAttribute="bottom" secondItem="G47-1r-7M4" secondAttribute="bottom" id="PxK-V4-rhL"/>
+                        <constraint firstItem="pbE-pr-EBt" firstAttribute="leading" secondItem="qnl-af-J9v" secondAttribute="leading" id="TMd-kR-zxp"/>
+                        <constraint firstAttribute="bottom" secondItem="pbE-pr-EBt" secondAttribute="bottom" id="x7L-EL-5ss"/>
+                    </constraints>
+                </view>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="kE0-ou-74D">
+                    <rect key="frame" x="15" y="114" width="363" height="467"/>
+                    <subviews>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="5Mq-0S-9P2">
+                            <rect key="frame" x="0.0" y="0.0" width="363" height="467"/>
+                        </imageView>
+                    </subviews>
+                    <constraints>
+                        <constraint firstAttribute="trailing" secondItem="5Mq-0S-9P2" secondAttribute="trailing" id="89O-8y-paz"/>
+                        <constraint firstItem="5Mq-0S-9P2" firstAttribute="top" secondItem="kE0-ou-74D" secondAttribute="top" id="HIR-mY-dNU"/>
+                        <constraint firstAttribute="height" constant="466.97000000000003" id="Pfq-jx-Thv"/>
+                        <constraint firstAttribute="bottom" secondItem="5Mq-0S-9P2" secondAttribute="bottom" id="k9F-Rv-BVJ"/>
+                        <constraint firstItem="5Mq-0S-9P2" firstAttribute="leading" secondItem="kE0-ou-74D" secondAttribute="leading" id="vx8-AT-9SK"/>
+                    </constraints>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                            <integer key="value" value="12"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="boolean" keyPath="layer.masksToBounds" value="YES"/>
+                    </userDefinedRuntimeAttributes>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="5vH-sT-BHz"/>
+            <color key="backgroundColor" red="0.054901960784313725" green="0.058823529411764705" blue="0.074509803921568626" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstItem="qnl-af-J9v" firstAttribute="top" secondItem="5vH-sT-BHz" secondAttribute="top" id="B0d-l4-4gY"/>
+                <constraint firstAttribute="trailing" secondItem="qnl-af-J9v" secondAttribute="trailing" id="BSR-hw-60d"/>
+                <constraint firstItem="kE0-ou-74D" firstAttribute="leading" secondItem="5vH-sT-BHz" secondAttribute="leading" constant="14.98" id="VvL-vh-81a"/>
+                <constraint firstItem="qnl-af-J9v" firstAttribute="leading" secondItem="5vH-sT-BHz" secondAttribute="leading" id="adH-S0-TXR"/>
+                <constraint firstItem="kE0-ou-74D" firstAttribute="top" secondItem="qnl-af-J9v" secondAttribute="bottom" constant="11.02" id="qGq-pc-Mzj"/>
+                <constraint firstItem="5vH-sT-BHz" firstAttribute="trailing" secondItem="kE0-ou-74D" secondAttribute="trailing" constant="15.02" id="z9B-5m-y5X"/>
+            </constraints>
+            <point key="canvasLocation" x="178" y="-42"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="modityBannaersecond" width="66" height="30"/>
+        <image name="numberStore" width="128" height="128"/>
+    </resources>
+</document>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="rzf-Co-z4F" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="znA-77-zer" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="hL9-Ed-brP" customClass="AHElevtLookCell" customModule="Bulter" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="180" height="247"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="180" height="247"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="backContent" translatesAutoresizingMaskIntoConstraints="NO" id="S5L-81-JGm">
+                        <rect key="frame" x="0.0" y="0.0" width="180" height="247"/>
+                    </imageView>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="0LR-Lp-6Sx">
+                        <rect key="frame" x="133" y="0.0" width="47" height="47"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="47.01" id="Thh-42-87e"/>
+                            <constraint firstAttribute="height" constant="47.02" id="R1i-72-MeQ"/>
+                        </constraints>
+                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                        <state key="normal" image="fgfgPhoneReusable"/>
+                    </button>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="VFq-wk-PMS"/>
+            <constraints>
+                <constraint firstItem="0LR-Lp-6Sx" firstAttribute="top" secondItem="hL9-Ed-brP" secondAttribute="top" id="nRh-EX-GAH"/>
+                <constraint firstAttribute="bottom" secondItem="S5L-81-JGm" secondAttribute="bottom" id="vhq-Mk-gip"/>
+                <constraint firstAttribute="trailing" secondItem="0LR-Lp-6Sx" secondAttribute="trailing" id="zJ2-2h-EwI"/>
+                <constraint firstItem="S5L-81-JGm" firstAttribute="top" secondItem="hL9-Ed-brP" secondAttribute="top" id="EEM-39-nDv"/>
+                <constraint firstAttribute="trailing" secondItem="S5L-81-JGm" secondAttribute="trailing" id="qgS-ap-wnj"/>
+                <constraint firstItem="S5L-81-JGm" firstAttribute="leading" secondItem="hL9-Ed-brP" secondAttribute="leading" id="Rbn-NR-NtF"/>
+            </constraints>
+            <size key="customSize" width="180" height="247"/>
+            <connections>
+                <outlet property="bgImage" destination="S5L-81-JGm" id="oZi-F4-WhR"/>
+                <outlet property="button" destination="0LR-Lp-6Sx" id="Xwv-fW-i6q"/>
+            </connections>
+            <point key="canvasLocation" x="230.53435114503816" y="58.098591549295776"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="backContent" width="168" height="227"/>
+        <image name="fgfgPhoneReusable" width="25" height="25"/>
+    </resources>
+</document>

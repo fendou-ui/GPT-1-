@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="rzf-Co-z4F" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="znA-77-zer" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="GtW-8m-LZA" customClass="BEPathSocketView" customModule="Bulter" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="231"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" insetsLayoutMarginsFromSafeArea="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MPc-Gq-bHD">
+                    <rect key="frame" x="0.0" y="0.0" width="393" height="231"/>
+                </imageView>
+            </subviews>
+            <constraints>
+                <constraint firstItem="MPc-Gq-bHD" firstAttribute="top" secondItem="GtW-8m-LZA" secondAttribute="top" id="h6Z-8X-2kM"/>
+                <constraint firstAttribute="trailing" secondItem="MPc-Gq-bHD" secondAttribute="trailing" id="4fd-BZ-eSD"/>
+                <constraint firstAttribute="bottom" secondItem="MPc-Gq-bHD" secondAttribute="bottom" id="lgD-T6-3Qo"/>
+                <constraint firstItem="MPc-Gq-bHD" firstAttribute="leading" secondItem="GtW-8m-LZA" secondAttribute="leading" id="UqO-6h-pBC"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <connections>
+                <outlet property="bgImage" destination="MPc-Gq-bHD" id="Vtf-tx-KVa"/>
+            </connections>
+            <point key="canvasLocation" x="130.53435114503816" y="205.98591549295776"/>
+        </view>
+    </objects>
+</document>

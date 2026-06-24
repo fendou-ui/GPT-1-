@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="rzf-Co-z4F" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="znA-77-zer" customClass="UIResponder"/>
+        <collectionReusableView opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="JbV-en-QjD" customClass="CResponseScaleView" customModule="Bulter" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="50"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <subviews>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="EdT-pz-uIA">
+                    <rect key="frame" x="15.999999999999996" y="12" width="40.666666666666657" height="22"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="22.02" id="txZ-5P-5qs"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                    <color key="textColor" red="0.035294117647058823" green="0.039215686274509803" blue="0.043137254901960784" alpha="1" colorSpace="calibratedRGB"/>
+                    <nil key="highlightedColor"/>
+                </label>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="wJT-8x-axY"/>
+            <constraints>
+                <constraint firstItem="EdT-pz-uIA" firstAttribute="top" secondItem="JbV-en-QjD" secondAttribute="top" constant="12.02" id="qVh-JH-4gd"/>
+                <constraint firstItem="EdT-pz-uIA" firstAttribute="leading" secondItem="JbV-en-QjD" secondAttribute="leading" constant="15.98" id="ezf-Ro-lWN"/>
+            </constraints>
+            <connections>
+                <outlet property="headerLabel" destination="EdT-pz-uIA" id="6wX-Hh-am6"/>
+            </connections>
+            <point key="canvasLocation" x="38" y="-16"/>
+        </collectionReusableView>
+    </objects>
+</document>

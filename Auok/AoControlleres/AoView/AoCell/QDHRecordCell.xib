@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="rzf-Co-z4F" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="znA-77-zer" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="hL9-Ed-brP" customClass="QDHRecordCell" customModule="Bulter" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="675"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="375" height="675"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="jiaoSetting" translatesAutoresizingMaskIntoConstraints="NO" id="SWt-QQ-Twl">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="675"/>
+                    </imageView>
+                    <imageView hidden="YES" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="whitebackPrefix_4.gif" translatesAutoresizingMaskIntoConstraints="NO" id="HtJ-xC-XtN" customClass="YYAnimatedImageView">
+                        <rect key="frame" x="170" y="68" width="172" height="240"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="171.99" id="nGb-Ra-ii1"/>
+                            <constraint firstAttribute="height" constant="240.01" id="Ki4-sF-25g"/>
+                        </constraints>
+                    </imageView>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="phonebtnResponse.gif" translatesAutoresizingMaskIntoConstraints="NO" id="O9S-Rg-fxx" customClass="YYAnimatedImageView">
+                        <rect key="frame" x="136" y="107" width="225" height="150"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="224.99" id="Dui-Bw-qHw"/>
+                            <constraint firstAttribute="height" constant="149.98" id="ou2-xF-jww"/>
+                        </constraints>
+                    </imageView>
+                </subviews>
+            </view>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="SWt-QQ-Twl" secondAttribute="bottom" id="oox-Kd-J9B"/>
+                <constraint firstItem="SWt-QQ-Twl" firstAttribute="top" secondItem="hL9-Ed-brP" secondAttribute="top" id="5rH-9R-2HI"/>
+                <constraint firstAttribute="trailing" secondItem="O9S-Rg-fxx" secondAttribute="trailing" constant="14.02" id="yZO-6p-B8x"/>
+                <constraint firstAttribute="trailing" secondItem="HtJ-xC-XtN" secondAttribute="trailing" constant="33.01" id="XaI-nx-Plq"/>
+                <constraint firstItem="HtJ-xC-XtN" firstAttribute="top" secondItem="hL9-Ed-brP" secondAttribute="top" constant="67.98" id="vjN-HM-kD1"/>
+                <constraint firstItem="O9S-Rg-fxx" firstAttribute="top" secondItem="hL9-Ed-brP" secondAttribute="top" constant="107.03" id="u6w-Nc-0ok"/>
+                <constraint firstItem="SWt-QQ-Twl" firstAttribute="leading" secondItem="hL9-Ed-brP" secondAttribute="leading" id="SZX-Ze-nXl"/>
+                <constraint firstAttribute="trailing" secondItem="SWt-QQ-Twl" secondAttribute="trailing" id="2b0-od-B7D"/>
+            </constraints>
+            <size key="customSize" width="344" height="658"/>
+            <connections>
+                <outlet property="cell_image" destination="SWt-QQ-Twl" id="B8v-kL-E6H"/>
+                <outlet property="danceImage" destination="HtJ-xC-XtN" id="RKB-K4-Gxs"/>
+                <outlet property="heightlayout" destination="ou2-xF-jww" id="uPG-I8-MUF"/>
+                <outlet property="toplayout" destination="u6w-Nc-0ok" id="U7C-NV-tZi"/>
+                <outlet property="widthlayout" destination="Dui-Bw-qHw" id="gA3-Ny-gDk"/>
+                <outlet property="xiufuImage" destination="O9S-Rg-fxx" id="s0O-Cc-NFW"/>
+            </connections>
+            <point key="canvasLocation" x="352.67175572519085" y="200.70422535211267"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="jiaoSetting" width="390" height="844"/>
+        <image name="whitebackPrefix_4.gif" width="338" height="600"/>
+        <image name="phonebtnResponse.gif" width="634" height="422"/>
+    </resources>
+</document>

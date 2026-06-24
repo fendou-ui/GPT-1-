@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="rzf-Co-z4F" userLabel="File's Owner" customClass="OLoadingController" customModule="Bulter" customModuleProvider="target">
+            <connections>
+                <outlet property="tableView" destination="UpS-iW-EPD" id="3UN-aE-kKE"/>
+                <outlet property="view" destination="Mph-Dq-gC4" id="6TK-kT-cbz"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="znA-77-zer" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="Mph-Dq-gC4">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Na7-WZ-E8O">
+                    <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                    <subviews>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Laz-W9-tBF">
+                            <rect key="frame" x="0.0" y="0.0" width="55" height="44"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="55.020000000000003" id="HX0-OY-GXa"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" image="numberStore"/>
+                            <connections>
+                                <action selector="backAction:" destination="rzf-Co-z4F" eventType="touchUpInside" id="sDd-0X-xAn"/>
+                            </connections>
+                        </button>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="积分明细" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="F68-13-du8">
+                            <rect key="frame" x="162" y="11.666666666666671" width="69.333333333333314" height="21"/>
+                            <fontDescription key="fontDescription" type="system" weight="medium" pointSize="17"/>
+                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <constraints>
+                        <constraint firstAttribute="bottom" secondItem="Laz-W9-tBF" secondAttribute="bottom" id="AeT-tw-bLL"/>
+                        <constraint firstItem="F68-13-du8" firstAttribute="centerY" secondItem="Na7-WZ-E8O" secondAttribute="centerY" id="AwH-3A-8l8"/>
+                        <constraint firstItem="F68-13-du8" firstAttribute="centerX" secondItem="Na7-WZ-E8O" secondAttribute="centerX" id="Ufl-RZ-1Ti"/>
+                        <constraint firstItem="Laz-W9-tBF" firstAttribute="leading" secondItem="Na7-WZ-E8O" secondAttribute="leading" id="dKI-RS-DKM"/>
+                        <constraint firstItem="Laz-W9-tBF" firstAttribute="top" secondItem="Na7-WZ-E8O" secondAttribute="top" id="gxP-fD-ORf"/>
+                        <constraint firstAttribute="height" constant="44.009999999999998" id="pWm-Bt-yoP"/>
+                    </constraints>
+                </view>
+                <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" style="plain" separatorStyle="none" rowHeight="0.0" sectionHeaderHeight="0.0" sectionFooterHeight="0.0" translatesAutoresizingMaskIntoConstraints="NO" id="UpS-iW-EPD">
+                    <rect key="frame" x="0.0" y="108" width="393" height="705"/>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <connections>
+                        <outlet property="dataSource" destination="rzf-Co-z4F" id="fhk-VH-5aF"/>
+                        <outlet property="delegate" destination="rzf-Co-z4F" id="odG-Ke-ySb"/>
+                    </connections>
+                </tableView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="5vH-sT-BHz"/>
+            <color key="backgroundColor" red="0.011764705882352941" green="0.070588235294117646" blue="0.20392156862745098" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="Na7-WZ-E8O" secondAttribute="trailing" id="GVx-VI-A0t"/>
+                <constraint firstItem="UpS-iW-EPD" firstAttribute="top" secondItem="Na7-WZ-E8O" secondAttribute="bottom" constant="5.0199999999999996" id="INY-Yd-rdK"/>
+                <constraint firstItem="Na7-WZ-E8O" firstAttribute="top" secondItem="5vH-sT-BHz" secondAttribute="top" id="Qvm-5l-wGO"/>
+                <constraint firstItem="5vH-sT-BHz" firstAttribute="trailing" secondItem="UpS-iW-EPD" secondAttribute="trailing" id="c9K-Kq-fRI"/>
+                <constraint firstItem="Na7-WZ-E8O" firstAttribute="leading" secondItem="5vH-sT-BHz" secondAttribute="leading" id="dVE-gU-GcZ"/>
+                <constraint firstItem="UpS-iW-EPD" firstAttribute="leading" secondItem="5vH-sT-BHz" secondAttribute="leading" id="ubK-lt-DI2"/>
+                <constraint firstItem="5vH-sT-BHz" firstAttribute="bottom" secondItem="UpS-iW-EPD" secondAttribute="bottom" constant="4.9900000000000002" id="vmK-cz-5A4"/>
+            </constraints>
+            <point key="canvasLocation" x="-179" y="-61"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="numberStore" width="128" height="128"/>
+    </resources>
+</document>

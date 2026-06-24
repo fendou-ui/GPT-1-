@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="rzf-Co-z4F" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="znA-77-zer" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="149" id="7re-hZ-hk5" customClass="NSocketCell" customModule="Auok" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="211"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="7re-hZ-hk5" id="r9E-Wg-mQa">
+                <rect key="frame" x="0.0" y="0.0" width="375" height="211"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="0fw-wn-6DV">
+                        <rect key="frame" x="16" y="12" width="315" height="187"/>
+                        <subviews>
+                            <view alpha="0.11" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Boy-cm-uKL">
+                                <rect key="frame" x="0.0" y="0.0" width="315" height="187"/>
+                                <color key="backgroundColor" red="0.10196078431372549" green="0.10588235294117647" blue="0.14901960784313725" alpha="1" colorSpace="calibratedRGB"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="16"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="抱歉，您的免费3条消息已用完，请解锁VIP无限聊天" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6sS-hn-gvF">
+                                <rect key="frame" x="19" y="19.999999999999996" width="276" height="33.666666666666657"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <color key="textColor" red="0.1137254902" green="0.1176470588" blue="0.16078431369999999" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="rs4-N3-fTm">
+                                <rect key="frame" x="19" y="74" width="277" height="42"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="openElevt"/>
+                                <connections>
+                                    <action selector="_enterElevtClick:" destination="7re-hZ-hk5" eventType="touchUpInside" id="VRK-ag-ZMz"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="FnV-cC-p11">
+                                <rect key="frame" x="19" y="128" width="277" height="42"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="freeNumber"/>
+                                <connections>
+                                    <action selector="_freeNumberClick:" destination="7re-hZ-hk5" eventType="touchUpInside" id="NE7-Yr-GXK"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="6sS-hn-gvF" secondAttribute="trailing" constant="20.010000000000002" id="6S8-eK-e4Q"/>
+                            <constraint firstAttribute="bottom" secondItem="FnV-cC-p11" secondAttribute="bottom" constant="17.02" id="6oO-B7-amr"/>
+                            <constraint firstAttribute="trailing" secondItem="FnV-cC-p11" secondAttribute="trailing" constant="18.989999999999998" id="AlP-4x-H5Q"/>
+                            <constraint firstItem="FnV-cC-p11" firstAttribute="leading" secondItem="0fw-wn-6DV" secondAttribute="leading" constant="18.98" id="CGJ-Ux-QDO"/>
+                            <constraint firstItem="Boy-cm-uKL" firstAttribute="leading" secondItem="0fw-wn-6DV" secondAttribute="leading" id="QG8-8D-tVs"/>
+                            <constraint firstAttribute="trailing" secondItem="rs4-N3-fTm" secondAttribute="trailing" constant="19.02" id="STq-lm-wpc"/>
+                            <constraint firstItem="Boy-cm-uKL" firstAttribute="top" secondItem="0fw-wn-6DV" secondAttribute="top" id="Vnk-CF-Xcq"/>
+                            <constraint firstAttribute="bottom" secondItem="Boy-cm-uKL" secondAttribute="bottom" id="XtA-vk-oJW"/>
+                            <constraint firstAttribute="height" constant="187.03999999999999" id="gQP-Uc-VI1"/>
+                            <constraint firstItem="6sS-hn-gvF" firstAttribute="top" secondItem="0fw-wn-6DV" secondAttribute="top" constant="19.989999999999998" id="h8P-fZ-CYK"/>
+                            <constraint firstItem="6sS-hn-gvF" firstAttribute="leading" secondItem="0fw-wn-6DV" secondAttribute="leading" constant="18.989999999999998" id="hCs-uD-BtB"/>
+                            <constraint firstAttribute="trailing" secondItem="Boy-cm-uKL" secondAttribute="trailing" id="hJw-Ae-QEF"/>
+                            <constraint firstItem="rs4-N3-fTm" firstAttribute="leading" secondItem="0fw-wn-6DV" secondAttribute="leading" constant="18.969999999999999" id="p2w-98-ho4"/>
+                            <constraint firstAttribute="bottom" secondItem="rs4-N3-fTm" secondAttribute="bottom" constant="71.010000000000005" id="yeK-wO-snJ"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                <integer key="value" value="16"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="0fw-wn-6DV" secondAttribute="bottom" constant="11.98" id="DQe-IY-p3C"/>
+                    <constraint firstAttribute="trailing" secondItem="0fw-wn-6DV" secondAttribute="trailing" constant="44.030000000000001" id="Y2S-pz-iCZ"/>
+                    <constraint firstItem="0fw-wn-6DV" firstAttribute="top" secondItem="r9E-Wg-mQa" secondAttribute="top" constant="11.98" id="keZ-r8-JWM"/>
+                    <constraint firstItem="0fw-wn-6DV" firstAttribute="leading" secondItem="r9E-Wg-mQa" secondAttribute="leading" constant="15.98" id="mSX-B7-dSE"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="2RE-MB-6IP"/>
+            <connections>
+                <outlet property="label" destination="6sS-hn-gvF" id="Mu3-e1-k7q"/>
+            </connections>
+            <point key="canvasLocation" x="85.496183206106863" y="24.295774647887324"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="freeNumber" width="251" height="42"/>
+        <image name="openElevt" width="251" height="42"/>
+    </resources>
+</document>

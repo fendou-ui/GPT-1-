@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="rzf-Co-z4F" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="znA-77-zer" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="GtW-8m-LZA" customClass="EPhoneView" customModule="Bulter" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="390" height="844"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <imageView clipsSubviews="YES" userInteractionEnabled="NO" alpha="0.29999999999999999" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="pDk-a5-x1d">
+                    <rect key="frame" x="0.0" y="0.0" width="390" height="844"/>
+                    <color key="backgroundColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                </imageView>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="rdz-aO-jWy">
+                    <rect key="frame" x="32" y="137" width="326" height="530"/>
+                    <subviews>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="uploadRecords" translatesAutoresizingMaskIntoConstraints="NO" id="Xsw-hj-KAY">
+                            <rect key="frame" x="0.0" y="0.0" width="326" height="390"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="390.01" id="mBK-fo-MUk"/>
+                            </constraints>
+                        </imageView>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="90p-UK-s2c">
+                            <rect key="frame" x="65" y="406" width="196" height="59"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="59.02" id="u1z-6e-f64"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" image="numberGundong"/>
+                            <connections>
+                                <action selector="upgrades:" destination="GtW-8m-LZA" eventType="touchUpInside" id="qoq-ec-Vmo"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="OXQ-1I-bz1">
+                            <rect key="frame" x="141" y="481" width="44" height="44"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="43.99" id="Hvi-Py-mEy"/>
+                                <constraint firstAttribute="height" constant="44.01" id="LOO-6g-XtK"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" image="scfgGundong"/>
+                            <connections>
+                                <action selector="close:" destination="GtW-8m-LZA" eventType="touchUpInside" id="Kd3-W5-ifN"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <constraints>
+                        <constraint firstItem="90p-UK-s2c" firstAttribute="top" secondItem="Xsw-hj-KAY" secondAttribute="bottom" constant="16.02" id="MLg-sO-ps2"/>
+                        <constraint firstAttribute="height" constant="530.01" id="01t-O1-kKI"/>
+                        <constraint firstItem="Xsw-hj-KAY" firstAttribute="top" secondItem="rdz-aO-jWy" secondAttribute="top" id="9ah-5d-GaB"/>
+                        <constraint firstAttribute="trailing" secondItem="Xsw-hj-KAY" secondAttribute="trailing" id="kOU-hn-Iu1"/>
+                        <constraint firstItem="90p-UK-s2c" firstAttribute="centerX" secondItem="rdz-aO-jWy" secondAttribute="centerX" id="n4F-Ml-DDZ"/>
+                        <constraint firstItem="OXQ-1I-bz1" firstAttribute="centerX" secondItem="rdz-aO-jWy" secondAttribute="centerX" id="FBf-mG-XgP"/>
+                        <constraint firstItem="Xsw-hj-KAY" firstAttribute="centerX" secondItem="rdz-aO-jWy" secondAttribute="centerX" id="p0l-jn-Tj0"/>
+                        <constraint firstAttribute="width" constant="325.98" id="oxo-Is-qKi"/>
+                        <constraint firstAttribute="bottom" secondItem="OXQ-1I-bz1" secondAttribute="bottom" constant="4.97" id="Y8v-hu-6jD"/>
+                        <constraint firstItem="Xsw-hj-KAY" firstAttribute="leading" secondItem="rdz-aO-jWy" secondAttribute="leading" id="alY-GY-aqn"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="EXa-zo-i1L"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="pDk-a5-x1d" secondAttribute="trailing" id="he3-23-paB"/>
+                <constraint firstItem="pDk-a5-x1d" firstAttribute="leading" secondItem="GtW-8m-LZA" secondAttribute="leading" id="ysF-zl-9Rf"/>
+                <constraint firstItem="rdz-aO-jWy" firstAttribute="centerX" secondItem="GtW-8m-LZA" secondAttribute="centerX" id="kIg-nS-KEn"/>
+                <constraint firstItem="rdz-aO-jWy" firstAttribute="centerY" secondItem="GtW-8m-LZA" secondAttribute="centerY" constant="-20" id="RNm-4s-Y9z"/>
+                <constraint firstAttribute="bottom" secondItem="pDk-a5-x1d" secondAttribute="bottom" id="yyS-vW-Jld"/>
+                <constraint firstItem="pDk-a5-x1d" firstAttribute="top" secondItem="GtW-8m-LZA" secondAttribute="top" id="X5K-Dq-y96"/>
+            </constraints>
+            <point key="canvasLocation" x="121.53846153846153" y="-11.374407582938389"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="uploadRecords" width="326" height="390"/>
+        <image name="scfgGundong" width="28" height="28"/>
+        <image name="numberGundong" width="196" height="62"/>
+    </resources>
+</document>

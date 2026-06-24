@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="rzf-Co-z4F" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="znA-77-zer" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="hL9-Ed-brP" customClass="CDHNewsCell" customModule="Bulter" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="119" height="119"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="119" height="119"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="chuangAssitant" translatesAutoresizingMaskIntoConstraints="NO" id="tN6-Zk-FuP">
+                        <rect key="frame" x="0.0" y="0.0" width="119" height="119"/>
+                    </imageView>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="pointPrefix_w" translatesAutoresizingMaskIntoConstraints="NO" id="tmk-Z0-mtZ">
+                        <rect key="frame" x="49" y="12" width="21" height="22"/>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="1:1" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1Pp-OT-7Pq">
+                        <rect key="frame" x="51" y="93" width="17" height="20"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="19.99" id="EcG-1u-kGJ"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                        <color key="textColor" red="0.035294117649999998" green="0.039215686270000001" blue="0.043137254899999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+            </view>
+            <constraints>
+                <constraint firstItem="tN6-Zk-FuP" firstAttribute="top" secondItem="hL9-Ed-brP" secondAttribute="top" id="JYV-h6-qW3"/>
+                <constraint firstAttribute="bottom" secondItem="1Pp-OT-7Pq" secondAttribute="bottom" constant="5.98" id="qCB-27-89R"/>
+                <constraint firstItem="1Pp-OT-7Pq" firstAttribute="centerX" secondItem="hL9-Ed-brP" secondAttribute="centerX" id="n3Z-aW-xzt"/>
+                <constraint firstItem="tN6-Zk-FuP" firstAttribute="leading" secondItem="hL9-Ed-brP" secondAttribute="leading" id="Xon-V0-OW2"/>
+                <constraint firstItem="tmk-Z0-mtZ" firstAttribute="top" secondItem="hL9-Ed-brP" secondAttribute="top" constant="11.99" id="kQ7-8U-tbT"/>
+                <constraint firstAttribute="bottom" secondItem="tN6-Zk-FuP" secondAttribute="bottom" id="DT7-9b-zat"/>
+                <constraint firstAttribute="trailing" secondItem="tN6-Zk-FuP" secondAttribute="trailing" id="f1B-Yh-wpY"/>
+                <constraint firstItem="tmk-Z0-mtZ" firstAttribute="centerX" secondItem="hL9-Ed-brP" secondAttribute="centerX" id="4K6-N4-9W5"/>
+            </constraints>
+            <size key="customSize" width="119" height="119"/>
+            <connections>
+                <outlet property="bgImageToplayout" destination="kQ7-8U-tbT" id="g7H-QS-KAd"/>
+                <outlet property="cell_bg_image" destination="tN6-Zk-FuP" id="fn7-jU-4mg"/>
+                <outlet property="scale_image" destination="tmk-Z0-mtZ" id="1oy-vB-MMB"/>
+                <outlet property="scale_label" destination="1Pp-OT-7Pq" id="j2U-nU-kI4"/>
+            </connections>
+            <point key="canvasLocation" x="182.44274809160305" y="11.619718309859156"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="chuangAssitant" width="61" height="61"/>
+        <image name="pointPrefix_w" width="21" height="22"/>
+    </resources>
+</document>

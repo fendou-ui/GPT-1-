@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="rzf-Co-z4F" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="znA-77-zer" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="hL9-Ed-brP" customClass="TPDHeaderCell" customModule="Bulter" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="148" height="89"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="148" height="89"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="rollingMemberOllection" translatesAutoresizingMaskIntoConstraints="NO" id="RmJ-1f-SaT">
+                        <rect key="frame" x="63" y="10" width="22" height="25"/>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VFY-a0-BQq">
+                        <rect key="frame" x="56.333333333333329" y="62" width="35.333333333333329" height="17"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="VFq-wk-PMS"/>
+            <constraints>
+                <constraint firstItem="RmJ-1f-SaT" firstAttribute="centerX" secondItem="hL9-Ed-brP" secondAttribute="centerX" id="T8m-3U-yO8"/>
+                <constraint firstItem="RmJ-1f-SaT" firstAttribute="top" secondItem="hL9-Ed-brP" secondAttribute="top" constant="9.98" id="AIY-Zw-prM"/>
+                <constraint firstAttribute="bottom" secondItem="VFY-a0-BQq" secondAttribute="bottom" constant="10.01" id="CsP-QA-76P"/>
+                <constraint firstItem="VFY-a0-BQq" firstAttribute="centerX" secondItem="hL9-Ed-brP" secondAttribute="centerX" id="H9h-qq-uAK"/>
+            </constraints>
+            <size key="customSize" width="148" height="89"/>
+            <connections>
+                <outlet property="icon" destination="RmJ-1f-SaT" id="Oz9-mR-AVo"/>
+                <outlet property="label" destination="VFY-a0-BQq" id="XXf-FQ-Qxg"/>
+            </connections>
+            <point key="canvasLocation" x="167.93893129770993" y="1.0563380281690142"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="rollingMemberOllection" width="22" height="25"/>
+    </resources>
+</document>

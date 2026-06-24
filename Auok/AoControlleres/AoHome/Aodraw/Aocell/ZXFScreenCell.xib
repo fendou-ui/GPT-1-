@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="rzf-Co-z4F" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="znA-77-zer" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="hL9-Ed-brP" customClass="ZXFScreenCell" customModule="Bulter" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="251" height="350"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="251" height="350"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="dko-sG-CMb">
+                        <rect key="frame" x="0.0" y="0.0" width="251" height="350"/>
+                    </imageView>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" alpha="0.69999999999999996" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Qmz-ce-Qmb">
+                        <rect key="frame" x="0.0" y="316" width="251" height="34"/>
+                        <color key="backgroundColor" red="0.054901960780000002" green="0.058823529409999999" blue="0.066666666669999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="33.99" id="1mg-pY-tSO"/>
+                        </constraints>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="OMi-9J-yhS">
+                        <rect key="frame" x="13" y="326.33333333333331" width="33" height="15.666666666666686"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                        <color key="textColor" red="0.89803921568627454" green="0.89803921568627454" blue="0.89803921568627454" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="VFq-wk-PMS"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="Qmz-ce-Qmb" secondAttribute="bottom" id="1bw-pw-mdr"/>
+                <constraint firstItem="dko-sG-CMb" firstAttribute="top" secondItem="hL9-Ed-brP" secondAttribute="top" id="gnV-3y-RAb"/>
+                <constraint firstAttribute="trailing" secondItem="dko-sG-CMb" secondAttribute="trailing" id="MWP-Gj-US4"/>
+                <constraint firstItem="dko-sG-CMb" firstAttribute="leading" secondItem="hL9-Ed-brP" secondAttribute="leading" id="M1u-jS-Bur"/>
+                <constraint firstAttribute="bottom" secondItem="OMi-9J-yhS" secondAttribute="bottom" constant="7.96" id="Zsq-c6-wHI"/>
+                <constraint firstItem="OMi-9J-yhS" firstAttribute="leading" secondItem="hL9-Ed-brP" secondAttribute="leading" constant="12.99" id="iZY-OH-Z5d"/>
+                <constraint firstItem="Qmz-ce-Qmb" firstAttribute="leading" secondItem="hL9-Ed-brP" secondAttribute="leading" id="RoL-Dh-IxV"/>
+                <constraint firstAttribute="bottom" secondItem="dko-sG-CMb" secondAttribute="bottom" id="Aq3-2c-E0n"/>
+                <constraint firstAttribute="trailing" secondItem="Qmz-ce-Qmb" secondAttribute="trailing" id="shX-jq-337"/>
+            </constraints>
+            <size key="customSize" width="251" height="350"/>
+            <connections>
+                <outlet property="picImage" destination="dko-sG-CMb" id="8Td-Wz-5vA"/>
+                <outlet property="stylelabel" destination="OMi-9J-yhS" id="Imy-gm-3jy"/>
+            </connections>
+            <point key="canvasLocation" x="39" y="11"/>
+        </collectionViewCell>
+    </objects>
+</document>

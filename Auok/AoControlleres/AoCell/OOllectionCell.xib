@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="rzf-Co-z4F" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="znA-77-zer" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="hL9-Ed-brP" customClass="OOllectionCell" customModule="Bulter" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="113" height="103"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="113" height="103"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="cell_select" translatesAutoresizingMaskIntoConstraints="NO" id="6fa-xl-Hjw">
+                        <rect key="frame" x="0.0" y="0.0" width="113" height="103"/>
+                    </imageView>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="SPQ-3R-AUf">
+                        <rect key="frame" x="4" y="4" width="105" height="95"/>
+                    </imageView>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="VFq-wk-PMS"/>
+            <constraints>
+                <constraint firstItem="SPQ-3R-AUf" firstAttribute="leading" secondItem="hL9-Ed-brP" secondAttribute="leading" constant="3.96" id="CeX-Eq-qjt"/>
+                <constraint firstItem="SPQ-3R-AUf" firstAttribute="top" secondItem="hL9-Ed-brP" secondAttribute="top" constant="3.99" id="vYN-Tk-HRD"/>
+                <constraint firstAttribute="bottom" secondItem="SPQ-3R-AUf" secondAttribute="bottom" constant="3.96" id="RkV-19-Glu"/>
+                <constraint firstAttribute="trailing" secondItem="6fa-xl-Hjw" secondAttribute="trailing" id="URZ-Mt-rS3"/>
+                <constraint firstAttribute="bottom" secondItem="6fa-xl-Hjw" secondAttribute="bottom" id="pwv-i1-YuT"/>
+                <constraint firstAttribute="trailing" secondItem="SPQ-3R-AUf" secondAttribute="trailing" constant="4.02" id="dra-cQ-7OD"/>
+                <constraint firstItem="6fa-xl-Hjw" firstAttribute="top" secondItem="hL9-Ed-brP" secondAttribute="top" id="vJE-G7-0h1"/>
+                <constraint firstItem="6fa-xl-Hjw" firstAttribute="leading" secondItem="hL9-Ed-brP" secondAttribute="leading" id="zdy-ZN-3gx"/>
+            </constraints>
+            <size key="customSize" width="113" height="103"/>
+            <connections>
+                <outlet property="Icon" destination="SPQ-3R-AUf" id="ChM-G7-XDu"/>
+                <outlet property="bgImage" destination="6fa-xl-Hjw" id="55Y-EI-X0J"/>
+            </connections>
+            <point key="canvasLocation" x="179.23076923076923" y="6.7535545023696679"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="cell_select" width="60" height="60"/>
+    </resources>
+</document>
